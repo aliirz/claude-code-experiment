@@ -1,0 +1,5 @@
+claude-code-sdk-python/
+venv/
+agent_workspace/
+.env
+*.pyc
